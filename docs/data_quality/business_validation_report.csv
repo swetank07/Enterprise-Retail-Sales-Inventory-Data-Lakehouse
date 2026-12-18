@@ -1,0 +1,9 @@
+dataset,validation_rule,failed_records
+sales,Negative values in Sales Amount,7491
+sales,Missing Product No,0
+sales,Missing Store,0
+inventory,Missing Product No,0
+inventory,Missing Store,0
+sales,Invalid date in Transaction Date,0
+inventory,Invalid date in Start Date,0
+inventory,Invalid date in End Date,0

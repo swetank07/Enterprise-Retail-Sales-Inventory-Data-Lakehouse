@@ -1,0 +1,36 @@
+dataset,column,data_type,null_count,unique_values
+sales,Transaction Date,str,0,326
+sales,Sales Type,str,0,5
+sales,Is Return,int64,0,2
+sales,Reason of Return,float64,125751,0
+sales,Supplier,str,0,30
+sales,Product No,str,0,2326
+sales,Product Description,str,0,2313
+sales,Product Division,str,0,3
+sales,Product Category,str,0,27
+sales,Product Subcategory,str,0,51
+sales,Product Segment,str,0,600
+sales,Store,str,0,40
+sales,Sales Channel,str,0,1
+sales,Qty Sold,float64,0,18
+sales,Sales Amount,float64,0,996
+sales,Cogs,float64,0,4992
+sales,Number of Transactions,int64,0,14
+inventory,Start Date,str,0,328
+inventory,End Date,str,0,328
+inventory,Stock Status,str,0,5
+inventory,Supplier,str,0,30
+inventory,Product No,str,0,2326
+inventory,Product Description,str,0,2313
+inventory,Product Division,str,0,3
+inventory,Product Category,str,0,27
+inventory,Product Subcategory,str,0,51
+inventory,Product Segment,str,0,600
+inventory,Store,str,0,40
+inventory,Store Type,str,0,1
+inventory,Sales Channel,str,0,1
+inventory,Qty on hand,int64,0,38
+inventory,Stocks Selling Amount,float64,0,633
+inventory,Cost of Stocks,float64,0,20554
+inventory,Stock Unit Selling Price,float64,0,80
+inventory,Stock Unit Cost Price,float64,0,16137
